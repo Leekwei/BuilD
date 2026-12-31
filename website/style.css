@@ -37,3 +37,5 @@ input{accent-color:var(--lime);font:inherit;margin:0;width:20px;height:20px;flex
 .fallback{font-size:15px}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 @media(max-width:780px){.choices{grid-template-columns:1fr}.downloads button{width:100%;margin-right:0;padding:13px}}
+
+#apk code{display:block;overflow-wrap:anywhere;color:var(--lime);padding:10px 0}.downloads details{max-width:850px;margin:18px 0;color:var(--soft)}.downloads summary{color:white;cursor:pointer;font-weight:600}.downloads button:disabled{opacity:.6;cursor:progress}

@@ -21,3 +21,19 @@
 .downloads small{color:var(--soft)}
 @media(max-width:700px){.platforms{grid-template-columns:1fr}.watch{margin-left:14px;font-size:15px}.hero .button{padding:12px 17px}}
 @media(max-width:370px){.watch{display:block;margin-left:0}.platforms .button{font-size:14px;padding:12px}}
+.downloads form{max-width:850px;margin:28px 0 18px;padding:clamp(18px,3vw,34px);border:1px solid var(--line);border-radius:24px;background:#131715}
+fieldset{padding:0;border:0;margin:0 0 22px;min-width:0}
+legend,label[for=email]{font-weight:bold;display:block;padding:0;margin-bottom:10px}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.choices label,.consent{display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.45;cursor:pointer;color:var(--soft)}
+.choices label,#email{border:1px solid #546055;border-radius:14px;padding:17px;background:#0b0e0d}
+.choices strong{display:block;color:white;font-size:22px;letter-spacing:-.04em}
+.choices label:has(:checked){background:#202b16;border-color:var(--lime)}
+input{accent-color:var(--lime);font:inherit;margin:0;width:20px;height:20px;flex-shrink:0}
+#email{width:100%;height:auto;color:white;padding:13px 15px}
+.consent{align-items:flex-start;margin-top:18px}
+.downloads button{cursor:pointer;font:inherit;font-weight:bold;margin:22px 18px 0 0}
+.downloads small{display:inline-block;margin-top:14px}
+.fallback{font-size:15px}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(max-width:780px){.choices{grid-template-columns:1fr}.downloads button{width:100%;margin-right:0;padding:13px}}

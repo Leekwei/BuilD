@@ -3,5 +3,29 @@
   "compatibility_date": "2026-01-01",
   "workers_dev": true,
   "preview_urls": false,
-  "assets": { "directory": "./website" }
+  "assets": {
+    "directory": "./website"
+  },
+  "main": "signup.js",
+  "d1_databases": [
+    {
+      "binding": "SIGNUPS",
+      "database_name": "build-training-log-signups"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "LIMIT",
+      "namespace_id": "714629",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "13 4 * * *"
+    ]
+  }
 }

@@ -7,3 +7,17 @@
 .demo p{max-width:440px;margin-top:16px}
 .demo video{width:100%;height:auto;max-width:420px;justify-self:center;border:1px solid var(--line);border-radius:24px}
 @media(max-width:700px){.demo{grid-template-columns:1fr;gap:34px}.hero .eyebrow{font-size:12px;letter-spacing:.06em}}
+
+.watch{display:inline-block;margin:18px 0 0 24px;font-weight:bold}
+.downloads{padding:clamp(44px,5vw,76px) 0;border-bottom:1px solid var(--line)}
+.downloads h2{font-size:clamp(44px,5vw,76px);margin:14px 0}
+.platforms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:28px 0 16px}
+.platforms article{width:100%;margin:0;padding:clamp(20px,3vw,40px);background:#151916;border:1px solid var(--line);border-radius:24px;display:flex;flex-direction:column;align-items:flex-start}
+.platforms h3{margin:12px 0;font-size:34px}
+.platforms p{margin-bottom:24px;max-width:38ch}
+.platforms .button{margin-top:auto;text-align:center;padding:12px 20px;font-size:16px}
+.platforms article+article .button{background:transparent;color:var(--lime);border-color:var(--lime)}
+.platforms article+article .button:hover{background:#26311b}
+.downloads small{color:var(--soft)}
+@media(max-width:700px){.platforms{grid-template-columns:1fr}.watch{margin-left:14px;font-size:15px}.hero .button{padding:12px 17px}}
+@media(max-width:370px){.watch{display:block;margin-left:0}.platforms .button{font-size:14px;padding:12px}}

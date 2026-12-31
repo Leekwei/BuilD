@@ -12,7 +12,6 @@
   panel.hidden=false;
   document.querySelector('#betaIntro').hidden=true;
   button.textContent='Download Android beta '+v.versionName+' · '+(v.size/1048576).toFixed(1)+' MB';
-  panel.querySelector('code').textContent=v.sha256;
   button.onclick=async()=>{
    button.disabled=true;
    try{
@@ -29,7 +28,7 @@
     a.href=URL.createObjectURL(new Blob([data],{type:'application/vnd.android.package-archive'}));
     a.download='BUILD-'+v.versionName+'-'+v.versionCode+'-beta.apk';
     document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
-    status.textContent='Checksum matched. Open the APK from Downloads to install.';
+    status.textContent='Download verified. Open the APK from Downloads to install.';
    }catch{status.textContent='Download or verification failed. Refresh this page and try again.'}
    finally{button.disabled=false}
   };
